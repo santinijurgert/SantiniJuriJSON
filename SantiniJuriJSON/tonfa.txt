@@ -1,0 +1,56 @@
+[
+  {
+    "nome": "Mario",
+    "cognome": "Rossi",
+    "dataNascita": "Nov 21, 2025, 10:41:39 AM",
+    "codiceFiscale": "AGDFRU67A51A392P",
+    "telefoni": [
+      {
+        "gestore": "Vodafone",
+        "numero": 123456789,
+        "roaming": false
+      },
+      {
+        "gestore": "TIM",
+        "numero": 987654321,
+        "roaming": true
+      }
+    ]
+  },
+  {
+    "nome": "Bart",
+    "cognome": "Fonsi",
+    "dataNascita": "Nov 21, 2025, 10:41:39 AM",
+    "codiceFiscale": "FNSBRT07C08G478J",
+    "telefoni": [
+      {
+        "gestore": "CoopVoce",
+        "numero": 754298764,
+        "roaming": true
+      },
+      {
+        "gestore": "Wind",
+        "numero": 987774321,
+        "roaming": true
+      }
+    ]
+  },
+  {
+    "nome": "Diopiro",
+    "cognome": "Spurghi",
+    "dataNascita": "Nov 21, 2025, 10:41:39 AM",
+    "codiceFiscale": "DPRSRG00S14B682K",
+    "telefoni": [
+      {
+        "gestore": "TIM",
+        "numero": 755598764,
+        "roaming": false
+      },
+      {
+        "gestore": "Wind",
+        "numero": 487744221,
+        "roaming": true
+      }
+    ]
+  }
+]
